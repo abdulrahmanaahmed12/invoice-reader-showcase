@@ -53,4 +53,4 @@ flowchart LR
 - write-excel-file
 
 > [!NOTE]
-> All people and records shown are made up. Accuracy was measured on computer-made invoices only: on 60 English and Arabic-English ones the total and date were right on 60, the supplier on 56 and the invoice number on 50. Arabic-only invoices read weaker, and Arabic-Indic digits and handwriting are not supported. Always check the values.
+> All people and records shown are made up. On 60 computer-made English and Arabic-English invoices the total and date were right on 60, the supplier on 57 and the invoice number on 52. On 120 public English receipts the total was right on 93, the date on 106 and the supplier on 67. Arabic-only invoices and Arabic-Indic digits are weak, and unclear pictures and handwriting are not read. Always check the values.
