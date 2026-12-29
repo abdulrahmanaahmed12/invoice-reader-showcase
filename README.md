@@ -1,8 +1,10 @@
-# From the Page (من الورقة)
+# Laqta (لقطة)
 
 > Turn invoices into a checked table and an Excel file in the browser, in English and Arabic.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white) ![Web Workers](https://img.shields.io/badge/Web%20Workers-555555?style=flat-square&logo=javascript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+**Live:** https://laqta.abdulrahmanbh.com
 
 ## Overview
 
@@ -37,7 +39,7 @@ flowchart LR
 </tr>
 <tr>
 <td width="50%" align="center"><img src="images/03-months.jpg" alt="Monthly totals"><br><sub>Monthly totals</sub></td>
-<td width="50%" align="center"><img src="images/04-about.jpg" alt="Accuracy and limits"><br><sub>Accuracy and limits</sub></td>
+<td width="50%" align="center"><img src="images/04-add.jpg" alt="Add invoices"><br><sub>Add invoices</sub></td>
 </tr>
 <tr>
 <td width="50%" align="center"><img src="images/05-arabic.jpg" alt="Arabic interface"><br><sub>Arabic interface</sub></td>
@@ -53,4 +55,4 @@ flowchart LR
 - write-excel-file
 
 > [!NOTE]
-> All people and records shown are made up. On 60 computer-made English and Arabic-English invoices the total and date were right on 60, the supplier on 57 and the invoice number on 52. On 120 public English receipts the total was right on 93, the date on 106 and the supplier on 67. Arabic-only invoices and Arabic-Indic digits are weak, and unclear pictures and handwriting are not read. Always check the values.
+> All people and records shown are made up. On 100 public English receipts the total was right on 84, the date on 96 and the supplier on 75. Arabic and mixed receipts are weaker: on 30 public Arabic-English receipts the total was right on 15, the date on 21 and the supplier on 13. Arabic-Indic digits are weak, and unclear pictures and handwriting are not read. Always check the values.
