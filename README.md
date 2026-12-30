@@ -57,4 +57,4 @@ flowchart LR
 - write-excel-file
 
 > [!NOTE]
-> All people and records shown are made up. On 100 public English receipts the total was right on 84, the date on 96 and the supplier on 75. Arabic and mixed receipts are weaker: on 30 public Arabic-English receipts the total was right on 15, the date on 21 and the supplier on 13. Arabic-Indic digits are weak, and unclear pictures and handwriting are not read. Always check the values.
+> All people and records shown are made up. On 150 public English receipts the total was right on 88%, the date on 97% and the supplier on 79%. Arabic and mixed receipts are weaker: on 30 public Arabic-English receipts the total was right on 15, the date on 21 and the supplier on 13. Arabic-Indic digits are weak, and unclear pictures and handwriting are not read. Always check the values.
