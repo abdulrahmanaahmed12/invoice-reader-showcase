@@ -17,6 +17,8 @@ A web app that reads invoices (images or PDF), fills an editable table and waits
 - Flags repeated invoices and keeps currencies apart
 - Several invoices at once, with a ledger and monthly totals
 - Excel download after every invoice is checked
+- Copy the table straight into Excel or Google Sheets; undo a removal
+- Installs on a phone and works without internet after the first reading
 - Works on laptop and phone, with photo tips and samples that follow the interface language
 - A report-a-problem button (an optional note and photo)
 - The live site is checked automatically every day
