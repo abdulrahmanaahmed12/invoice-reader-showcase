@@ -19,6 +19,8 @@ A web app that reads invoices (images or PDF), fills an editable table and waits
 - Excel download after every invoice is checked
 - Copy the table straight into Excel or Google Sheets; undo a removal
 - Installs on a phone and works without internet after the first reading
+- Straighten a tilted photo by dragging its corners; warns when a tax invoice shows no supplier VAT number
+- Quarterly VAT workbook, pictures as a tidy zip, backup and restore
 - Works on laptop and phone, with photo tips and samples that follow the interface language
 - A report-a-problem button (an optional note and photo)
 - The live site is checked automatically every day
