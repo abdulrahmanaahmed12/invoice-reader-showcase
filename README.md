@@ -13,6 +13,8 @@ A web app that reads invoices (images or PDF), fills an editable table and waits
 ## Features
 
 - Reads supplier, number, date, amount before VAT, VAT, total and currency
+- Reads a text PDF directly with no download, and the QR code on Saudi (ZATCA) invoices
+- Share a picture or PDF to the installed app on Android
 - Checks the sum and 10% VAT, and marks fields that need a look
 - Flags repeated invoices and keeps currencies apart
 - Several invoices at once, with a ledger and monthly totals
@@ -59,6 +61,7 @@ flowchart LR
 - JavaScript
 - Tesseract.js and PaddleOCR PP-OCRv5 models (WebAssembly)
 - pdf.js
+- jsQR
 - write-excel-file
 
 > [!NOTE]
